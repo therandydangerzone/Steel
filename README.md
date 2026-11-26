@@ -5,7 +5,6 @@ To download the beta click the zip file. After downloading the zip file extract 
 Double click the extracted folder and click the executable. Once the game starts press M(keyboard) or menu button(Xbox controller) and view the controls for the game.  
 Here is a link of gameplay on a different level https://www.youtube.com/watch?v=4TbTrL86_Wg.
 The C++ code that was used to create the game is available to view on this repository.
-On blueprintUE I have 10 blueprints examples added that were used for the game. I can always share more upon request. 
-Link : https://blueprintue.com/profile/bvesterblueprints/.
+On blueprintUE I have 10 blueprints examples added that were used for the game. I can always share more upon request https://blueprintue.com/profile/bvesterblueprints/.
 
 I hope you enjoy the demo!
