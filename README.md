@@ -1,4 +1,4 @@
-A playable beta demo built in **Unreal Engine 5.5** using C++ and Blueprints. All audio, meshes, and textures are sourced from [Fab.com](https://fab.com).
+A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. All audio, meshes, and textures are sourced from [Fab.com](https://fab.com).
 
 ## Getting Started
 1. Go to **Releases** and download the **Demo Game** `.zip` file.
