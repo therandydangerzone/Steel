@@ -1,10 +1,17 @@
-This is a demo game made using Unreal Engine 5.5. For this game use an Xbox controller or keyboard and mouse to play it. 
-All of the audio, meshes, and textures used are from Fab.com. 
-There is one released beta version available under releases. 
-To download the beta click the Demo Game zip file. After downloading the zip file extract the zip file to a new folder.
-Double click the extracted folder and click the executable. Once the game starts press M(keyboard) or menu button(Xbox controller) and view the controls for the game.  
-Here is a link of gameplay on a different level https://www.youtube.com/watch?v=4TbTrL86_Wg.
-The C++ code that was used to create the game is available to view on this repository.
-On blueprintUE I have 10 blueprints examples added that were used for the game. I can always share more upon request https://blueprintue.com/profile/bvesterblueprints/.
+A playable beta demo built in **Unreal Engine 5.5** using C++ and Blueprints. All audio, meshes, and textures are sourced from [Fab.com](https://fab.com).
 
-I hope you enjoy the demo!
+## Getting Started
+1. Go to **Releases** and download the **Demo Game** `.zip` file.
+2. Extract the `.zip` into a new folder.
+3. Open the extracted folder and run the executable (`.exe`).
+
+## Controls
+* **Input:** Xbox controller or keyboard and mouse.
+* **In-Game Menu:** Press `M` (Keyboard) or the **Menu** button (Xbox) to view full controls.
+
+## Code & Showcase
+* **Gameplay Video:** [Watch gameplay from another level](https://youtube.com)
+* **C++ Source:** Available directly in this repository.
+* **Blueprints:** View 10 sample Blueprints on [blueprintUE](https://blueprintue.com) *(more available upon request)*.
+
+*Enjoy the demo!*
