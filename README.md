@@ -10,7 +10,7 @@ A playable beta demo built in **Unreal Engine 5.5** using C++ and Blueprints. Al
 * **In-Game Menu:** Press `M` (Keyboard) or the **Menu** button (Xbox) to view full controls.
 
 ## Code & Showcase
-* **Gameplay Video:** [Watch gameplay from another level](https://youtube.com)
+* **Gameplay Video:** [Watch gameplay from another level](https://www.youtube.com/watch?v=4TbTrL86_Wg))
 * **C++ Source:** Available directly in this repository.
 * **Blueprints:** View 10 sample Blueprints on [blueprintUE](https://blueprintue.com) *(more available upon request)*.
 
