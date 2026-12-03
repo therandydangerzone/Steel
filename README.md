@@ -1,4 +1,4 @@
-A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. All audio, meshes, and textures are sourced from [Fab.com](https://fab.com).
+A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. All audio, meshes, and textures are sourced from [Fab.com](https://fab.com). 
 
 ## Getting Started
 1. Go to **Releases** and download the **Demo Game** `.zip` file.
@@ -9,7 +9,8 @@ A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. Al
 
 ## Controls
 * **Input:** Xbox controller or keyboard and mouse.
-* **In-Game Menu:** Press `M` (Keyboard) or the **Menu** button (Xbox) to view full controls.
+* **In-Game Menu:** Press `K` (Keyboard) or the **Select** button (Xbox) to view full controls.
+* **Game starts with controls up on the screen you can toggle them on and off.
 
 ## Code & Showcase
 * **Gameplay Video:** ([YouTube Link!](https://www.youtube.com/watch?v=4TbTrL86_Wg))
