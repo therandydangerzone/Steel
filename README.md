@@ -10,7 +10,7 @@ A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. Al
 ## Controls
 * **Input:** Xbox controller or keyboard and mouse.
 * **In-Game Menu:** Press `K` (Keyboard) or the **Select** button (Xbox) to view full controls.
-* **Game starts with controls up on the screen you can toggle them on and off.
+* Game starts with controls up on the screen you can toggle them on and off.
 
 ## Code & Showcase
 * **Gameplay Video:** ([YouTube Link!](https://www.youtube.com/watch?v=4TbTrL86_Wg))
