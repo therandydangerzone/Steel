@@ -4,6 +4,8 @@ A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. Al
 1. Go to **Releases** and download the **Demo Game** `.zip` file.
 2. Extract the `.zip` into a new folder.
 3. Open the extracted folder and run the executable (`.exe`).
+4. If a message alert pops up stating the .exe is not recognized click more info and then run anyways.
+5. If it states you need to install visual studio installer click install(very small download) then the game will run.
 
 ## Controls
 * **Input:** Xbox controller or keyboard and mouse.
