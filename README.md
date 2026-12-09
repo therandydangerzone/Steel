@@ -17,5 +17,6 @@ A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. Al
 * **Input:** Xbox controller or keyboard and mouse.
 * **In-Game Menu:** Press `M` (Keyboard) or the **Start** button (Xbox).
 * Game starts with controls up on the screen you can toggle them on and off using `K` (Keyboard) or the **Select** button (Xbox).
+* Make sure to talk to the floating character when the game starts so you can open the portal that allows you to see your score after playing.
 
 *Enjoy the demo!*
