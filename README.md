@@ -1,7 +1,7 @@
 A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. All audio, meshes, and textures are sourced from [Fab.com](https://fab.com). 
 
 ## Code & Showcase
-* <img src="./section-title.svg?v=10" alt="GAMEPLAY VIDEO:" align="middle"> [YouTube Link!]([YOUR_VIDEO_URL](https://www.youtube.com/watch?v=4TbTrL86_Wg))
+* <img src="./section-title.svg?v=10" alt="GAMEPLAY VIDEO:" align="absmiddle"> [YouTube Link!]([YOUR_VIDEO_URL](https://www.youtube.com/watch?v=4TbTrL86_Wg))
 * **C++ Source:** Available directly in this repository.
 * **Blueprints:** View 10 sample Blueprints on [blueprintUE](https://blueprintue.com) *(more available upon request)*.
 
