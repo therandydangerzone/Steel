@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="950" height="44" viewBox="0 0 950 44" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="31" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#ef4444">
+  <text x="0" y="31" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#ef4444" text-decoration="underline">
     Gameplay video click here!
-    <animate attributeName="fill" values="#991b1b;#ff4d4d;#991b1b" dur="2s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#991b1b;#ff4d4d;#991b1b" dur="1s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="1s" repeatCount="indefinite" />
   </text>
 </svg>
