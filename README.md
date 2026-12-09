@@ -9,14 +9,14 @@ A playable demo game built in **Unreal Engine 5.5** using C++ and Blueprints. Al
 4. If a message alert pops up stating the .exe is not recognized click more info and then run anyways.
 5. If a message alert states you need to install visual studio installer click install(very small download) then the game will run.
 
-## Code & Blueprint Showcase
-* **C++ Source:** Available directly in this repository.
-* **Blueprints:** View 10 sample Blueprints on [blueprintUE](https://blueprintue.com) *(more available upon request)*.
-
 ## Controls
 * **Input:** Xbox controller or keyboard and mouse.
 * **In-Game Menu:** Press `M` (Keyboard) or the **Start** button (Xbox).
 * Game starts with controls up on the screen you can toggle them on and off using `K` (Keyboard) or the **Select** button (Xbox).
 * Make sure to talk to the floating character when the game starts so you can open the portal that allows you to see your score after playing.
+
+## Code & Blueprint Showcase
+* **C++ Source:** Available directly in this repository.
+* **Blueprints:** View 10 sample Blueprints on [blueprintUE](https://blueprintue.com) *(more available upon request)*.
 
 *Enjoy the demo!*
