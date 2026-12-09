@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="148" height="20" viewBox="0 0 148 22" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="17" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#ef4444">
-    GAMEPLAY VIDEO
+  <text x="0" y="17" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#ef4444">
+    GAMEPLAY VIDEO ->
     <animate attributeName="fill" values="#991b1b;#ff4d4d;#991b1b" dur="2s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite" />
   </text>
